@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "meteor-orbiter-zh-cn",
+  "version": "1.0.6-zh.1+26.3",
+  "name": "Meteor Orbiter 汉化",
+  "description": "Meteor Orbiter 汉化：meteor-orbiter 1.0.6-26.3 的独立简体中文显示补丁，不修改原模组 JAR。",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "orbiter.zhcn.ZhEntrypoint"
+    ]
+  },
+  "mixins": [
+    "meteor-orbiter-zh-cn.mixins.json"
+  ],
+  "depends": {
+    "java": ">=25",
+    "minecraft": "~26.3",
+    "fabricloader": ">=0.19.5",
+    "meteor-orbiter": "1.0.6-26.3",
+    "meteor-client": "26.3-60"
+  }
+}

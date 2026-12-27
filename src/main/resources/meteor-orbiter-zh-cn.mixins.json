@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "priority": 1200,
+  "package": "orbiter.zhcn.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "AddonInitMixin",
+    "CategoryAccessor",
+    "CommandMixin",
+    "DefaultSettingsWidgetFactoryMixin",
+    "HudInfoMixin",
+    "ModuleAccessor",
+    "ModuleMixin",
+    "SettingAccessor",
+    "SettingGroupAccessor",
+    "WDropdownMixin",
+    "WMeteorDropdownMixin",
+    "WMeteorDropdownValueMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
